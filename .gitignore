@@ -1,0 +1,18 @@
+# Keep confidential design assets outside the portfolio
+*.pdf
+*.pptx
+*.docx
+*.zip
+*.sp
+*.spi
+*.scs
+*.raw
+*.psf
+*.oa
+*.cds
+*.log
+private/
+calculations/
+pdk/
+netlists/
+raw_simulations/
